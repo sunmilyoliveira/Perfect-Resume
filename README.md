@@ -52,7 +52,7 @@ Como a primeira versão é estática, basta abrir `index.html` em um navegador. 
 
 URL prevista no GitHub Pages: https://sunmilyoliveira.github.io/Perfect-Resume/
 
-O deploy é automatizado pelo workflow em `.github/workflows/pages.yml`, após a configuração do GitHub Pages para usar GitHub Actions. A disponibilidade pública deve ser confirmada depois da primeira execução bem-sucedida.
+O deploy é automatizado pelo workflow em `.github/workflows/pages.yml`, após a configuração do GitHub Pages para usar GitHub Actions. **Atenção para a primeira publicação:** o GitHub Pages ainda precisa ser ativado uma vez nas configurações do repositório. Acesse Settings → Pages → Build and deployment → Source e selecione **GitHub Actions**. Depois disso, o workflow publica automaticamente a cada atualização na branch `main`.
 
 ## Próximas evoluções
 
@@ -68,4 +68,4 @@ Nesta versão, os textos permanecem no navegador e não são enviados a uma API.
 
 ## Status
 
-MVP inicial em desenvolvimento e validação. A análise é demonstrativa e deve ser apresentada como apoio à revisão do currículo, não como ferramenta de decisão de contratação.
+MVP funcional implementado; publicação pública pendente da ativação inicial do GitHub Pages e da validação do deploy. A análise é demonstrativa e deve ser apresentada como apoio à revisão do currículo, não como ferramenta de decisão de contratação.
